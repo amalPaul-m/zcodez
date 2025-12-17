@@ -1,7 +1,6 @@
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import "./bgAnimate.css";
-import TextFade from "./text-fade.jsx";
 
 const AnimatedHeader = () => {
   const canvasRef = useRef(null);
@@ -184,7 +183,7 @@ const AnimatedHeader = () => {
       >
         <canvas ref={canvasRef} className="absolute inset-0" />
       </div>
-      <TextFade />
+      
     </>
   );
 };
